@@ -1,0 +1,46 @@
+Καφενείο «Λιόγερμα» — Πιστώσεις φωτογραφιών
+Όλες οι φωτογραφίες προέρχονται από τα δωρεάν επίπεδα Unsplash / Pexels (εμπορική χρήση
+επιτρέπεται, βλ. research/r3-type-color-photos.md §3.4). Όλες έχουν υποστεί επεξεργασία
+duotone/grain μέσω CSS στο site για οπτική συνέπεια.
+
+tavli-coffee.jpg
+  Φωτογράφος: Betül Batmaz
+  Πηγή: https://www.pexels.com/photo/top-view-of-coffee-and-backgammon-game-setup-28680371/
+  Χρήση: hero (σηματοδοτική εικόνα)
+
+coffee-briki.webp
+  Φωτογράφος: Kadir Celep
+  Πηγή: https://unsplash.com/photos/gray-ceramic-vase-on-white-stove-mGrPdHJbU2Y
+  Χρήση: ενότητα «η μέρα στο Λιόγερμα» — πρωί
+
+terrace-noon.jpg
+  Φωτογράφος: Ivan Georgiev
+  Πηγή: https://www.pexels.com/photo/outdoor-cafe-chairs-and-tables-in-spain-29626516/
+  Χρήση: ενότητα «η μέρα στο Λιόγερμα» — μεσημέρι
+
+sunset-lights.webp
+  Φωτογράφος: Holly Yvonne
+  Πηγή: https://unsplash.com/photos/three-light-bulbs-on-a-string-at-sunset-YTaMQ2qo_e8
+  Χρήση: ενότητα «η μέρα στο Λιόγερμα» — βράδυ
+
+sweets-baklava.webp
+  Φωτογράφος: Anastase Maragos
+  Πηγή: https://unsplash.com/photos/triangular-food-on-plate-uiu4_8GsCtk
+  Χρήση: κατάλογος / gallery (γλυκά ταψιού)
+
+weathered-door.jpg
+  Φωτογράφος: Anne-Marie (Pexels contributor)
+  Πηγή: https://www.pexels.com/photo/rustic-blue-door-set-in-weathered-stone-wall-35531213/
+  Χρήση: gallery (υφή/βεραμάν)
+
+--- Αντικαταστάσεις photo pass (2026-07-21, Mindspire) ---
+warm-coffee-wood.jpg
+  Φωτογράφος: Nada Mohamed · Πηγή: https://www.pexels.com/photo/36035589/ · Άδεια: Pexels License · Χρήση: hero + og:image + gallery (αντί tavli-coffee.jpg — τάβλι μη επιβεβαιωμένο για τον lead)
+beer-flight.jpg
+  Φωτογράφος: Donovan Kelly · Πηγή: https://www.pexels.com/photo/27623565/ · Άδεια: Pexels License · Χρήση: gallery (αντί sweets-baklava.webp — ΠΡΟΣΟΧΗ: το sweets-baklava.webp δείχνει ετικέτα τρίτου ζαχαροπλαστείου, μην ξαναχρησιμοποιηθεί χωρίς έλεγχο)
+morning-cappuccino.jpg
+  Φωτογράφος: Ani Coloca · Πηγή: https://www.pexels.com/photo/27874915/ · Άδεια: Pexels License · Χρήση: «Η μέρα»/Πρωί + gallery (αντί coffee-briki.webp — σπιτική κουζίνα, δεν ταίριαζε)
+courtyard-tables.jpg
+  Φωτογράφος: neslihan · Πηγή: https://www.pexels.com/photo/32989060/ · Άδεια: Pexels License · Χρήση: «Η μέρα»/Μεσημέρι + gallery (αντί terrace-noon.jpg — πεζοδρόμιο, όχι αυλή)
+evening-cocktail.jpg
+  Φωτογράφος: Ника Алексеева · Πηγή: https://www.pexels.com/photo/12153098/ · Άδεια: Pexels License · Χρήση: gallery (αντί δεύτερης εμφάνισης του warm-coffee-wood.jpg — προσθέτει τη cocktail όψη)
